@@ -1,0 +1,3 @@
+# Everything in this repo is an experiment.
+
+In the wiki for this repo, the experiment is to take a bunch of markdown that was building a ReadTheDocs site, move it into a new structure in a local .docx with a bunch more material and rearrange it there until the structure seems reasonable, then use [pandoc](http://johnmacfarlane.net/pandoc/) to turn the .docx back into markdown and then load the markdown into a GitHub wiki and have it look decent. Images and symbols will fail; what else? What happens to the generated TOC and page footers? Do internal cross-reference links survive? We'll see, starting on the next page. 
