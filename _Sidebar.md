@@ -9,3 +9,5 @@
 [Establishing your managed cloud configuration](https://github.com/rose-coste/guide/wiki/guide#establishing-your-managed-cloud-configuration)
 
 [Preparing for productivity](https://github.com/rose-coste/guide/wiki/guide#preparing-for-productivity)
+
+[Succeeding in the managed cloud](https://github.com/rose-coste/guide/wiki/guide#succeeding-in-the-managed-cloud)
