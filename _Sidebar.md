@@ -2,4 +2,4 @@
 
 [Introducing the Rackspace Managed Cloud](https://github.com/rose-coste/guide/wiki/guide#introducing-the-rackspace-managed-cloud)
 
-title 3
+[Touring the managed cloud, service by service](https://github.com/rose-coste/guide/wiki/guide#touring-the-managed-cloud-service-by-service)
