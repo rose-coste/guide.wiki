@@ -3,3 +3,5 @@
 [Introducing the Rackspace Managed Cloud](https://github.com/rose-coste/guide/wiki/guide#introducing-the-rackspace-managed-cloud)
 
 [Touring the managed cloud, service by service](https://github.com/rose-coste/guide/wiki/guide#touring-the-managed-cloud-service-by-service)
+
+[Interacting with the managed cloud](https://github.com/rose-coste/guide/wiki/guide#interacting-with-the-managed-cloud)
