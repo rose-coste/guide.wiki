@@ -5,3 +5,5 @@
 [Touring the managed cloud, service by service](https://github.com/rose-coste/guide/wiki/guide#touring-the-managed-cloud-service-by-service)
 
 [Interacting with the managed cloud](https://github.com/rose-coste/guide/wiki/guide#interacting-with-the-managed-cloud)
+
+[Establishing your managed cloud configuration](https://github.com/rose-coste/guide/wiki/guide#establishing-your-managed-cloud-configuration)
